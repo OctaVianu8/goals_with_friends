@@ -123,13 +123,18 @@ class GoalProvider extends ChangeNotifier {
       final docRef = await _firestore.collection('goals').add(goal.toFirestore());
       final newGoal = goal.copyWith(id: docRef.id);
 
-      // Schedule notification if set
+      // Schedule notification if set (don't fail if notification fails)
       if (notificationTime != null && type == GoalType.doSomething) {
-        await NotificationService.instance.scheduleGoalReminder(
-          goalId: docRef.id,
-          goalTitle: title,
-          time: notificationTime,
-        );
+        try {
+          await NotificationService.instance.scheduleGoalReminder(
+            goalId: docRef.id,
+            goalTitle: title,
+            time: notificationTime,
+          );
+        } catch (notifError) {
+          debugPrint('Notification scheduling failed: $notifError');
+          // Don't fail goal creation if notification fails
+        }
       }
 
       // Add to local cache
@@ -139,7 +144,7 @@ class GoalProvider extends ChangeNotifier {
       return newGoal;
     } catch (e) {
       debugPrint('Error creating goal: $e');
-      _error = 'Failed to create goal';
+      _error = 'Failed to create goal: $e';
       notifyListeners();
       return null;
     }

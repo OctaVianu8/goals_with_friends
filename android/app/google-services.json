@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "457482463210",
+    "project_id": "goals-with-friends-309de",
+    "storage_bucket": "goals-with-friends-309de.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:457482463210:android:5266904ed43d23ceabf493",
+        "android_client_info": {
+          "package_name": "com.octavianstanescu.goalswithfriends"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "457482463210-vpoh3jk94cmjldak6dep1uorvh1303dm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBWaRmvKsgk-1S3iqcItNuLLFD40F-AuI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "457482463210-vpoh3jk94cmjldak6dep1uorvh1303dm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

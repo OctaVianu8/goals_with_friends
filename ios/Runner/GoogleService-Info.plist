@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>457482463210-v5ol6p949v3fqn4ad1vhgqf8l4hi344r.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.457482463210-v5ol6p949v3fqn4ad1vhgqf8l4hi344r</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDeLoowv5TK2p9rTQ0iLITzxnM-usnBYO0</string>
+	<key>GCM_SENDER_ID</key>
+	<string>457482463210</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.octavianstanescu.goalswithfriends</string>
+	<key>PROJECT_ID</key>
+	<string>goals-with-friends-309de</string>
+	<key>STORAGE_BUCKET</key>
+	<string>goals-with-friends-309de.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:457482463210:ios:0cd5b1ec209eb958abf493</string>
+</dict>
+</plist>
